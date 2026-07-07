@@ -1,0 +1,349 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Magan Lal",
+      "email": "admin@tweakbooks.com",
+      "phone": "+91 9328291864",
+      "password": "adminpassword123",
+      "role": "ADMIN"
+    },
+    {
+      "id": "user-customer",
+      "name": "Rajesh Patel",
+      "email": "customer@tweakbooks.com",
+      "phone": "+91 9876543210",
+      "password": "customerpassword123",
+      "role": "CUSTOMER"
+    }
+  ],
+  "books": [
+    {
+      "id": "book-hp-dot",
+      "title": "The Debt of Time",
+      "author": "ShayaLonnie",
+      "category": "FANFICTION",
+      "animeSeries": null,
+      "condition": "NEW",
+      "price": 450,
+      "rentalPricePerDay": 15,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&q=80&w=400",
+      "description": "If you sent your soul back in time, how far would you go to save the ones you love? A massive, legendary Harry Potter Marauders-era time travel fanfiction focusing on Hermione Granger, Sirius Black, and Remus Lupin. Highly acclaimed and community-loved.",
+      "stock": 5
+    },
+    {
+      "id": "book-hp-iso",
+      "title": "Isolation",
+      "author": "BexChan",
+      "category": "FANFICTION",
+      "animeSeries": null,
+      "condition": "REFURBISHED",
+      "price": 240,
+      "rentalPricePerDay": 8,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=400",
+      "description": "He can't leave the room. Her room. Hermione Granger has to share her dormitory with Draco Malfoy. A classic enemies-to-lovers story set during the Deathly Hallows timeline. Refurbished copies have clean bindings and minor spine creases, saved from landfill.",
+      "stock": 3
+    },
+    {
+      "id": "book-hp-atyd",
+      "title": "All the Young Dudes",
+      "author": "MsKingBean89",
+      "category": "FANFICTION",
+      "animeSeries": null,
+      "condition": "NEW",
+      "price": 899,
+      "rentalPricePerDay": 25,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&q=80&w=400",
+      "description": "A comprehensive history of the Marauders at Hogwarts from 1971 to 1995. Written from the perspective of Remus Lupin, this fanfiction has gained massive global popularity, spawning dedicated fan art and physical print bindings.",
+      "stock": 4
+    },
+    {
+      "id": "book-op-1",
+      "title": "One Piece, Vol. 1",
+      "author": "Eiichiro Oda",
+      "category": "MANGA",
+      "animeSeries": "One Piece",
+      "condition": "NEW",
+      "price": 699,
+      "rentalPricePerDay": 20,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&q=80&w=400",
+      "description": "Meet Monkey D. Luffy, a boy who dreams of becoming the King of all Pirates! As a child, Luffy ate a Devil Fruit and gained the powers of a rubber man. Now, he's setting off on a grand adventure in search of the legendary One Piece treasure.",
+      "stock": 10
+    },
+    {
+      "id": "book-op-2",
+      "title": "One Piece, Vol. 2",
+      "author": "Eiichiro Oda",
+      "category": "MANGA",
+      "animeSeries": "One Piece",
+      "condition": "REFURBISHED",
+      "price": 350,
+      "rentalPricePerDay": 10,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&q=80&w=400",
+      "description": "Luffy and Zoro meet Nami, a thief specializing in stealing from pirates. Can they convince her to join their crew? Refurbished version: professionally rebound spine, completely clean pages, looks like new but 50% cheaper!",
+      "stock": 2
+    },
+    {
+      "id": "book-ds-1",
+      "title": "Demon Slayer: Kimetsu no Yaiba, Vol. 1",
+      "author": "Koyoharu Gotouge",
+      "category": "MANGA",
+      "animeSeries": "Demon Slayer",
+      "condition": "NEW",
+      "price": 599,
+      "rentalPricePerDay": 15,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&q=80&w=400",
+      "description": "In Taisho-era Japan, kindhearted Tanjiro Kamado finds his family slaughtered by a demon. To make matters worse, his sole surviving sister Nezuko has been transformed into a demon herself. Tanjiro resolves to become a demon slayer to cure her.",
+      "stock": 8
+    },
+    {
+      "id": "book-jjk-1",
+      "title": "Jujutsu Kaisen, Vol. 1",
+      "author": "Gege Akutami",
+      "category": "MANGA",
+      "animeSeries": "Jujutsu Kaisen",
+      "condition": "NEW",
+      "price": 650,
+      "rentalPricePerDay": 18,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1580477667995-2b94f01c9516?auto=format&fit=crop&q=80&w=400",
+      "description": "Yuji Itadori is a high school student with extraordinary physical abilities. To save his friends from a cursed spirit, he swallows a rotting finger of the legendary curse Ryomen Sukuna, hosting him in his own soul. Thus begins his Jujutsu journey.",
+      "stock": 7
+    },
+    {
+      "id": "book-mha-1",
+      "title": "My Hero Academia, Vol. 1",
+      "author": "Kohei Horikoshi",
+      "category": "MANGA",
+      "animeSeries": "My Hero Academia",
+      "condition": "NEW",
+      "price": 599,
+      "rentalPricePerDay": 15,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1560942485-b2a11cc13456?auto=format&fit=crop&q=80&w=400",
+      "description": "In a world where 80% of the population has superpowered Quirks, Izuku Midoriya is born completely powerless. Despite this, he dreams of entering the prestigious U.A. High School. After a chance encounter with the number one hero All Might, his fate changes.",
+      "stock": 6
+    },
+    {
+      "id": "book-bio-wof",
+      "title": "Wings of Fire",
+      "author": "A.P.J. Abdul Kalam",
+      "category": "BIOGRAPHY",
+      "animeSeries": null,
+      "condition": "NEW",
+      "price": 350,
+      "rentalPricePerDay": 10,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1541963463532-d68292c34b19?auto=format&fit=crop&q=80&w=400",
+      "description": "The inspiring autobiography of Dr. A.P.J. Abdul Kalam, the former President of India and the 'Missile Man' who rose from a humble background in Rameswaram to lead India's premier space and defense research projects.",
+      "stock": 12
+    },
+    {
+      "id": "book-bio-jobs",
+      "title": "Steve Jobs",
+      "author": "Walter Isaacson",
+      "category": "BIOGRAPHY",
+      "animeSeries": null,
+      "condition": "REFURBISHED",
+      "price": 280,
+      "rentalPricePerDay": 10,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&q=80&w=400",
+      "description": "Based on more than forty interviews with Jobs conducted over two years—as well as interviews with more than a hundred family members, friends, adversaries, competitors, and colleagues—Walter Isaacson has written a riveting story of the roller-coaster life and searingly intense personality of a creative entrepreneur. Refurbished version: Clean pages, slightly worn cover.",
+      "stock": 4
+    },
+    {
+      "id": "book-bio-anne",
+      "title": "The Diary of a Young Girl",
+      "author": "Anne Frank",
+      "category": "BIOGRAPHY",
+      "animeSeries": null,
+      "condition": "NEW",
+      "price": 250,
+      "rentalPricePerDay": 8,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&q=80&w=400",
+      "description": "Discovered in the attic in which she spent the last years of her life, Anne Frank's remarkable diary has become a world classic—a powerful reminder of the horrors of war and an eloquent testament to the human spirit.",
+      "stock": 15
+    },
+    {
+      "id": "book-edu-hcverma",
+      "title": "Concepts of Physics, Vol. 1",
+      "author": "H.C. Verma",
+      "category": "EDUCATIONAL",
+      "animeSeries": null,
+      "condition": "NEW",
+      "price": 450,
+      "rentalPricePerDay": 15,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=400",
+      "description": "The definitive textbook on physics for high school and pre-college students in India. Known for its clear explanations, rich conceptual questions, and challenging numerical problems, it is an essential reference guide for engineering aspirants.",
+      "stock": 20
+    },
+    {
+      "id": "book-edu-maths",
+      "title": "Higher Engineering Mathematics",
+      "author": "B.S. Grewal",
+      "category": "EDUCATIONAL",
+      "animeSeries": null,
+      "condition": "NEW",
+      "price": 899,
+      "rentalPricePerDay": 30,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=400",
+      "description": "A comprehensive reference book for undergraduate engineering and science students. Covers topics in advanced algebra, calculus, differential equations, complex analysis, and numerical methods.",
+      "stock": 10
+    },
+    {
+      "id": "book-edu-db",
+      "title": "Fundamentals of Database Systems",
+      "author": "Elmasri & Navathe",
+      "category": "EDUCATIONAL",
+      "animeSeries": null,
+      "condition": "REFURBISHED",
+      "price": 360,
+      "rentalPricePerDay": 12,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=400",
+      "description": "A leading textbook for database courses. Focuses on the fundamentals of database design, languages, and system implementation. Refurbished version: professionally softbound, perfect binding, zero writing on interior pages. Ideal for CS university students.",
+      "stock": 3
+    },
+    {
+      "id": "mco6nkacpwgp6s43m9ty8r",
+      "createdAt": "2026-07-07T11:57:59.635Z",
+      "title": "Auto book",
+      "author": "Yash Patel",
+      "category": "EDUCATIONAL",
+      "animeSeries": null,
+      "condition": "NEW",
+      "price": 10,
+      "rentalPricePerDay": 15,
+      "isRentable": true,
+      "isAvailable": true,
+      "coverImageUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=400",
+      "description": "this is superbook",
+      "stock": 1
+    }
+  ],
+  "wikiEntries": [
+    {
+      "id": "wiki-op",
+      "title": "One Piece (Manga Series)",
+      "type": "SERIES",
+      "slug": "one-piece",
+      "synopsis": "One Piece is a Japanese manga series written and illustrated by Eiichiro Oda. It has been serialized in Shueisha's shonen manga magazine Weekly Shōnen Jump since July 1997. The story follows the adventures of Monkey D. Luffy and his Straw Hat Pirates as they explore the Grand Line in search of the ultimate treasure, the 'One Piece', in order to become the next King of the Pirates.",
+      "authorBio": "Eiichiro Oda is a Japanese manga artist, best known as the creator of One Piece. With more than 516.5 million tankōbon copies in circulation worldwide, One Piece is the best-selling manga series in history.",
+      "relatedBookIds": [
+        "book-op-1",
+        "book-op-2"
+      ],
+      "coverImageUrl": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+      "id": "wiki-oda",
+      "title": "Eiichiro Oda",
+      "type": "AUTHOR",
+      "slug": "eiichiro-oda",
+      "synopsis": "Eiichiro Oda (born January 1, 1975) is a renowned Japanese manga artist. He is widely considered one of the artists who changed the history of manga. His series, One Piece, has received massive global acclaim and holds the Guinness World Record for the most copies published for the same comic book series by a single author.",
+      "authorBio": "Oda began working for Shueisha's Weekly Shonen Jump at age 17 and has spent nearly 30 years detailing the world of Luffy. He is known for his close relationship with fans, answering questions in his SBS columns.",
+      "relatedBookIds": [
+        "book-op-1",
+        "book-op-2"
+      ],
+      "coverImageUrl": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+      "id": "wiki-kalam",
+      "title": "A.P.J. Abdul Kalam",
+      "type": "AUTHOR",
+      "slug": "apj-abdul-kalam",
+      "synopsis": "Avul Pakir Jainulabdeen Abdul Kalam (15 October 1931 – 27 July 2015) was an Indian aerospace scientist and statesman who served as the 11th President of India from 2002 to 2007. He spent four decades as a scientist and science administrator, mainly at the Defence Research and Development Organisation (DRDO) and Indian Space Research Organisation (ISRO).",
+      "authorBio": "Known as the People's President and the Missile Man of India, Dr. Kalam was awarded the Bharat Ratna, India's highest civilian honor. He was a dedicated advocate for education, youth empowerment, and scientific development, writing several inspiring books.",
+      "relatedBookIds": [
+        "book-bio-wof"
+      ],
+      "coverImageUrl": "https://images.unsplash.com/photo-1541963463532-d68292c34b19?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+      "id": "wiki-dot",
+      "title": "The Debt of Time (Fanfiction)",
+      "type": "BOOK",
+      "slug": "the-debt-of-time",
+      "synopsis": "The Debt of Time is a massive 154-chapter Harry Potter fanfiction written by ShayaLonnie. First completed in 2016, it is widely considered one of the best Marauder-era fanfictions ever written. The story deals with complex time travel mechanics, ancient magical contracts, and deep character development for Hermione Granger, Sirius Black, Remus Lupin, and James Potter.",
+      "authorBio": "ShayaLonnie is an active and prominent figure in the Harry Potter fanfiction community, known for creating expansive, lore-abiding stories with rich character interactions.",
+      "relatedBookIds": [
+        "book-hp-dot"
+      ],
+      "coverImageUrl": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&q=80&w=400"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "customerName": "Aravind Patel",
+      "rating": 5,
+      "message": "I've been renting college textbooks from Tweakbooks since my engineering days. Magan Lal always has the latest reference books available at very low daily rental rates. A lifesaver for college students in Bardoli!",
+      "isFeatured": true
+    },
+    {
+      "id": "test-2",
+      "customerName": "Priyanshi Shah",
+      "rating": 5,
+      "message": "Best place to buy Manga in South Gujarat! Their refurbished Manga is in absolutely pristine condition, sometimes you can't even tell it was owned before. Magan Bhai is super friendly and remembers what anime series I read.",
+      "isFeatured": true
+    },
+    {
+      "id": "test-3",
+      "customerName": "Rajesh Mehta",
+      "rating": 5,
+      "message": "Tweakbooks is an institution in Bardoli. Established in 1996, they have served three generations. I used to buy biographies here with my father, and now I bring my own children. Wonderful to see them go digital!",
+      "isFeatured": true
+    }
+  ],
+  "discounts": [
+    {
+      "id": "disc-diwali",
+      "title": "Diwali Festival Bonanza",
+      "description": "Celebrate the festival of lights with books! Get flat 20% off across all Manga and Biography titles. Bring home a new adventure this festive season.",
+      "percentOff": 20,
+      "startDate": "2026-10-25T00:00:00Z",
+      "endDate": "2026-11-10T00:00:00Z",
+      "isActive": true,
+      "bannerImageUrl": "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": "disc-backtoschool",
+      "title": "Back to School Drive",
+      "description": "Rent or buy educational textbooks at an extra 15% off. Make your return to college and school smooth with reference guides from H.C. Verma, B.S. Grewal, and more.",
+      "percentOff": 15,
+      "startDate": "2026-06-01T00:00:00Z",
+      "endDate": "2026-07-31T00:00:00Z",
+      "isActive": true,
+      "bannerImageUrl": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&q=80&w=800"
+    }
+  ],
+  "sellRequests": [],
+  "orders": [],
+  "orderItems": [],
+  "rentals": []
+}

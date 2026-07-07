@@ -1,0 +1,159 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum Role {
+  CUSTOMER
+  ADMIN
+}
+
+enum Category {
+  FANFICTION
+  MANGA
+  EDUCATIONAL
+  BIOGRAPHY
+}
+
+enum Condition {
+  NEW
+  REFURBISHED
+}
+
+enum OrderType {
+  BUY
+  RENT
+  MIXED
+}
+
+enum RequestStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum RentalStatus {
+  ACTIVE
+  RETURNED
+  OVERDUE
+}
+
+enum WikiType {
+  BOOK
+  AUTHOR
+  SERIES
+}
+
+model User {
+  id           String        @id @default(uuid())
+  name         String
+  email        String        @unique
+  phone        String?
+  password     String
+  role         Role          @default(CUSTOMER)
+  createdAt    DateTime      @default(now())
+  sellRequests SellRequest[]
+  orders       Order[]
+}
+
+model Book {
+  id                 String      @id @default(uuid())
+  title              String
+  author             String
+  category           Category
+  animeSeries        String?
+  condition          Condition   @default(NEW)
+  price              Float
+  rentalPricePerDay  Float       @default(0.0)
+  isRentable         Boolean     @default(false)
+  isAvailable        Boolean     @default(true)
+  coverImageUrl      String
+  description        String
+  stock              Int         @default(1)
+  createdAt          DateTime    @default(now())
+  orderItems         OrderItem[]
+}
+
+model SellRequest {
+  id             String        @id @default(uuid())
+  userId         String
+  user           User          @relation(fields: [userId], references: [id])
+  bookTitle      String
+  author         String
+  category       Category
+  conditionNotes String
+  imageUrls      String[]
+  proposedPrice  Float
+  status         RequestStatus @default(PENDING)
+  createdAt      DateTime      @default(now())
+}
+
+model Order {
+  id          String      @id @default(uuid())
+  userId      String
+  user        User        @relation(fields: [userId], references: [id])
+  totalAmount Float
+  orderType   OrderType
+  status      String      @default("PENDING") // PENDING, PAID, CANCELLED
+  paymentId   String?
+  createdAt   DateTime    @default(now())
+  items       OrderItem[]
+}
+
+model OrderItem {
+  id              String    @id @default(uuid())
+  orderId         String
+  order           Order     @relation(fields: [orderId], references: [id])
+  bookId          String
+  book            Book      @relation(fields: [bookId], references: [id])
+  quantity        Int
+  type            OrderType // BUY or RENT
+  rentalDays      Int?
+  priceAtPurchase Float
+  rentals         Rental[]
+}
+
+model Rental {
+  id           String       @id @default(uuid())
+  orderItemId  String
+  orderItem    OrderItem    @relation(fields: [orderItemId], references: [id])
+  startDate    DateTime     @default(now())
+  dueDate      DateTime
+  returnedDate DateTime?
+  lateFee      Float        @default(0.0)
+  status       RentalStatus @default(ACTIVE)
+}
+
+model WikiEntry {
+  id             String    @id @default(uuid())
+  title          String
+  type           WikiType
+  slug           String    @unique
+  synopsis       String
+  authorBio      String?
+  relatedBookIds String[]
+  coverImageUrl  String?
+}
+
+model Discount {
+  id             String   @id @default(uuid())
+  title          String
+  description    String
+  percentOff     Float
+  startDate      DateTime
+  endDate        DateTime
+  isActive       Boolean  @default(true)
+  bannerImageUrl String?
+}
+
+model Testimonial {
+  id           String   @id @default(uuid())
+  customerName String
+  rating       Int      @default(5)
+  message      String
+  isFeatured   Boolean  @default(false)
+}
